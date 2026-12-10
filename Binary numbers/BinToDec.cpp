@@ -39,9 +39,6 @@ int main()
 
 
 
-/* 
-++ → progression, iteration, counter. Readers expect increment only; expression value often ignored.
+//  ++ : progression, iteration, counter.. increment only; expression value often ignored.
 
-+= → accumulation, arithmetic modification, or variable-step update. Readers may expect the result to be used.
-
-*/
+//  += : accumulation, arithmetic modification, or variable-step update.. readers may expect the result to be used.
